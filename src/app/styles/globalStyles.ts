@@ -12,13 +12,14 @@ export const globalStyles: Record<string, CSSObject> = {
     padding: 0,
     height: '100%',
     width: '100%',
-    overflowX: 'hidden',
+  },
+  '#root': {
+    height: '100%',
+    display: 'flex',
+    flexDirection: 'column',
   },
   a: {
     textDecoration: 'none',
-  },
-  main: {
-    flexGrow: 1,
   },
   ul: {
     listStyleType: 'none',

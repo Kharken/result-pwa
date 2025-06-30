@@ -4,10 +4,12 @@ import { routerConfig } from '@app/router/routeConfig';
 
 import { useAuth } from '@auth/model/hooks/useAuth';
 import { Button, Flex, Group, Text } from '@mantine/core';
+import { useMediaQuery } from '@mantine/hooks';
 
 export const AuthStatus = () => {
   const auth = useAuth();
   const navigate = useNavigate();
+  const isMobile = useMediaQuery('(max-width: 768px)');
 
   const handleSignOut = () => {
     auth?.signOut(() => {
@@ -18,6 +20,8 @@ export const AuthStatus = () => {
   if (auth && auth.user === null) {
     return (
       <Flex
+        direction={isMobile ? 'column' : 'row'}
+        rowGap={10}
         columnGap={30}
         align="center"
         justify="flex-start"

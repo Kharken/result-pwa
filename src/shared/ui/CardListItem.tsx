@@ -22,13 +22,14 @@ export const CardListItem = ({
       <Link
         to={to}
         state={state}
-        style={{ textDecoration: 'none' }}
+        style={{ textDecoration: 'none', display: 'block' }}
       >
         <Paper
           withBorder
           p="md"
           radius="md"
           shadow="xs"
+          style={{ width: '100%', maxWidth: 400, margin: '0 auto' }}
         >
           <Text
             fw={600}

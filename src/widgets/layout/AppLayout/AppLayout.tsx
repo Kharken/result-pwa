@@ -4,27 +4,27 @@ import { Footer } from '@layout/Footer/Footer';
 import { Header } from '@layout/Header/Header';
 
 import { AuthStatus } from '@features/auth';
-import { Flex } from '@mantine/core';
+import { Box } from '@mantine/core';
 
 export const AppLayout = () => {
   return (
-    <>
-      <Flex
-        direction="column"
-        style={{
-          minHeight: '100vh',
-          overflowY: 'hidden',
-          maxWidth: '1280px',
-          marginInline: 'auto',
-        }}
+    <Box
+      style={{
+        minHeight: '100%',
+        maxWidth: '1280px',
+        marginInline: 'auto',
+        paddingInline: '1rem',
+      }}
+    >
+      <AuthStatus />
+      <Header />
+      <Box
+        component="main"
+        style={{ flex: '1 0 auto' }}
       >
-        <AuthStatus />
-        <Header />
-        <main style={{ flexGrow: 1 }}>
-          <Outlet />
-        </main>
-        <Footer />
-      </Flex>
-    </>
+        <Outlet />
+      </Box>
+      <Footer />
+    </Box>
   );
 };

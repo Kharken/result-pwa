@@ -41,3 +41,7 @@ export interface CommonData {
 export interface CommonSubData extends Pick<CommonData, 'name'> {
   url: string;
 }
+
+export interface LayoutComponentProps {
+  component: 'header' | 'footer';
+}
