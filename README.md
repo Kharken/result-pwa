@@ -4,7 +4,7 @@
 * Stream Middle
 * Group 15
 * Student - Andreev Yuriy
-* Project - React Architecture (module 5)
+* Project - PWA (module 6)
 
 * General - this project shows solution of tasks of 'React Architecture' module
 * Project objectives:
