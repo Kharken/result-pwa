@@ -4,13 +4,14 @@ import { Footer } from '@layout/Footer/Footer';
 import { Header } from '@layout/Header/Header';
 
 import { AuthStatus } from '@features/auth';
-import { Box } from '@mantine/core';
+import { Box, Flex } from '@mantine/core';
 
 export const AppLayout = () => {
   return (
-    <Box
+    <Flex
+      direction="column"
       style={{
-        minHeight: '100%',
+        minHeight: '100vh',
         maxWidth: '1280px',
         marginInline: 'auto',
         paddingInline: '1rem',
@@ -25,6 +26,6 @@ export const AppLayout = () => {
         <Outlet />
       </Box>
       <Footer />
-    </Box>
+    </Flex>
   );
 };

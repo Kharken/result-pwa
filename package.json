@@ -29,7 +29,9 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.6.3",
-    "vite-tsconfig-paths": "^5.1.4"
+    "vite-plugin-pwa": "^1.0.1",
+    "vite-tsconfig-paths": "^5.1.4",
+    "workbox-precaching": "^7.3.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.8.0",

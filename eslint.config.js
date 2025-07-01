@@ -102,5 +102,6 @@ export default defineConfig([
     'eslint.config.js',
     'plopfile.js',
     'postcss.config.js',
+    'sw.js',
   ]),
 ]);

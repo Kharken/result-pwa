@@ -18,22 +18,9 @@ export const MainPage = () => {
     >
       <img
         src="/assets/img.png"
-        alt="Rick and Morty Universe"
-        style={{
-          width: '100%',
-          maxWidth: '400px',
-          height: 'auto',
-          marginBottom: '1rem',
-        }}
-      />
-      <img
-        src="/assets/img.png"
         alt=""
-        style={{ width: '100%', maxWidth: 400, margin: '0 auto' }}
+        style={{ width: '100%', maxWidth: 1280, margin: '0 auto' }}
       />
-      {[...Array(50)].map((_, i) => (
-        <p key={i}>Line {i + 1}</p>
-      ))}
       <Text
         size="xl"
         fw={600}
