@@ -5,6 +5,7 @@
     "src/**/*.tsx",
     "commitlint.config.js",
     "vite.config.ts",
-    "src/sw.js"
+    "sw.js",
+    "src/app.js"
   ]
 }

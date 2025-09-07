@@ -58,7 +58,7 @@
     "isolatedModules": true,
     "noEmit": true
   },
-  "include": ["src", "src/sw.js", "vite.config.ts"],
+  "include": ["src", "sw.js", "vite.config.ts"],
   "references": [
     {
       "path": "./tsconfig.node.json"
